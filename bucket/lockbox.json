@@ -1,0 +1,24 @@
+{
+    "version": "2.0.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/makerstufferupper/lockbox/releases/download/v2.0.1/lockbox_2.0.1_windows_amd64.zip",
+            "bin": [
+                "lockbox.exe",
+                "lockboxd.exe"
+            ],
+            "hash": "ef6292bc787ad1bcbb0a47e8054f88673fd3508f41517dd5dae212e2e34a3526"
+        },
+        "arm64": {
+            "url": "https://github.com/makerstufferupper/lockbox/releases/download/v2.0.1/lockbox_2.0.1_windows_arm64.zip",
+            "bin": [
+                "lockbox.exe",
+                "lockboxd.exe"
+            ],
+            "hash": "38a1c73124ae55b9c835fbaabebc5d708b423bd802c286e4cd928d8f2095a7b0"
+        }
+    },
+    "homepage": "https://github.com/makerstufferupper/lockbox",
+    "license": "MIT",
+    "description": "Self-hosted, model-blind unified secret manager for AI agents"
+}
